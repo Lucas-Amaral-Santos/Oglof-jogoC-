@@ -1,0 +1,307 @@
+# depslib dependency file v1.0
+1512084519 source:c:\users\lucas amaral\documents\ciência da computação\periodo ii\programação de computadores ii\oglofs revenge delta\ninja.c
+	<allegro.h>
+	<time.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro.h
+	"allegro/base.h"
+	"allegro/system.h"
+	"allegro/debug.h"
+	"allegro/unicode.h"
+	"allegro/mouse.h"
+	"allegro/timer.h"
+	"allegro/keyboard.h"
+	"allegro/joystick.h"
+	"allegro/palette.h"
+	"allegro/gfx.h"
+	"allegro/color.h"
+	"allegro/draw.h"
+	"allegro/rle.h"
+	"allegro/compiled.h"
+	"allegro/text.h"
+	"allegro/font.h"
+	"allegro/fli.h"
+	"allegro/config.h"
+	"allegro/gui.h"
+	"allegro/sound.h"
+	"allegro/file.h"
+	"allegro/lzss.h"
+	"allegro/datafile.h"
+	"allegro/fixed.h"
+	"allegro/fmaths.h"
+	"allegro/matrix.h"
+	"allegro/quat.h"
+	"allegro/3d.h"
+	"allegro/3dmaths.h"
+	"allegro/alcompat.h"
+	"allegro/fix.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\base.h
+	<errno.h>
+	<limits.h>
+	<stdarg.h>
+	<stddef.h>
+	<stdlib.h>
+	<time.h>
+	<string.h>
+	<fortify/fortify.h>
+	<dmalloc.h>
+	"internal/alconfig.h"
+
+1306758300 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\internal\alconfig.h
+	"allegro/platform/alplatf.h"
+	"allegro/platform/aldjgpp.h"
+	"allegro/platform/alwatcom.h"
+	"allegro/platform/almngw32.h"
+	"allegro/platform/aldmc.h"
+	"allegro/platform/albcc32.h"
+	"allegro/platform/almsvc.h"
+	"allegro/platform/albecfg.h"
+	"allegro/platform/albecfg.h"
+	"allegro/platform/almaccfg.h"
+	"allegro/platform/alosxcfg.h"
+	"allegro/platform/alqnxcfg.h"
+	"allegro/platform/alucfg.h"
+	"allegro/platform/alpspcfg.h"
+	"allegro/platform/astdint.h"
+
+1306130434 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\alplatf.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\aldjgpp.h
+	<pc.h>
+	<dir.h>
+	<dpmi.h>
+	<go32.h>
+	<fcntl.h>
+	<unistd.h>
+	<sys/farptr.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\alwatcom.h
+	<io.h>
+	<i86.h>
+	<conio.h>
+	<fcntl.h>
+	<direct.h>
+	<malloc.h>
+
+1306758294 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\almngw32.h
+	<io.h>
+	<fcntl.h>
+	<direct.h>
+	<malloc.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\aldmc.h
+	<io.h>
+	<fcntl.h>
+	<stdint.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\albcc32.h
+	<io.h>
+	<fcntl.h>
+	<direct.h>
+	<malloc.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\almsvc.h
+	<io.h>
+	<fcntl.h>
+	<direct.h>
+	<malloc.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\albecfg.h
+	<fcntl.h>
+	<unistd.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\almaccfg.h
+	<MacTypes.h>
+	<QuickDraw.h>
+	<FCntl.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\alosxcfg.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\alqnxcfg.h
+	<stdio.h>
+	<stdlib.h>
+	<fcntl.h>
+	<unistd.h>
+
+1306126624 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\alucfg.h
+	<fcntl.h>
+	<unistd.h>
+	"allegro/platform/alunixac.h"
+
+1306126624 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\alpspcfg.h
+	<fcntl.h>
+	<unistd.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\astdint.h
+	<inttypes.h>
+	<stdint.h>
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\system.h
+	"base.h"
+	"unicode.h"
+	"config.h"
+	"inline/system.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\unicode.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\config.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\system.inl
+	"allegro/debug.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\debug.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\mouse.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\timer.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\keyboard.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\joystick.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\palette.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\gfx.h
+	"3d.h"
+	"base.h"
+	"fixed.h"
+	"inline/gfx.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\3d.h
+	"base.h"
+	"fixed.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\fixed.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\gfx.inl
+	"allegro/debug.h"
+	"asm.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\asm.inl
+	"allegro/platform/al386gcc.h"
+	"allegro/platform/al386vc.h"
+	"allegro/platform/al386wat.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\al386gcc.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\al386vc.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\platform\al386wat.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\color.h
+	"base.h"
+	"palette.h"
+	"inline/color.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\color.inl
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\draw.h
+	"base.h"
+	"fixed.h"
+	"gfx.h"
+	"inline/draw.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\draw.inl
+	"allegro/debug.h"
+	"allegro/3d.h"
+	"gfx.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\rle.h
+	"base.h"
+	"gfx.h"
+	"inline/rle.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\rle.inl
+	"allegro/debug.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\compiled.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\text.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\font.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\fli.h
+	"base.h"
+	"palette.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\gui.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\sound.h
+	"base.h"
+	"digi.h"
+	"stream.h"
+	"midi.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\digi.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\stream.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\midi.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\file.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\lzss.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\datafile.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\fmaths.h
+	"base.h"
+	"fixed.h"
+	"inline/fmaths.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\fmaths.inl
+	"asm.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\matrix.h
+	"base.h"
+	"fixed.h"
+	"fmaths.h"
+	"inline/matrix.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\matrix.inl
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\quat.h
+	"base.h"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\3dmaths.h
+	"base.h"
+	"fixed.h"
+	"inline/3dmaths.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\3dmaths.inl
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\alcompat.h
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\fix.h
+	"fixed.h"
+	"fmaths.h"
+	"inline/fix.inl"
+
+1306126626 c:\allegro-4.4.2-mingw-4.5.2\include\allegro\inline\fix.inl
+
+1512219901 source:c:\users\lucas amaral\documents\ciência da computação\periodo ii\programação de computadores ii\oglofs revenge delta\ninja_funçoes.c
+	<stdio.h>
+	<allegro.h>
+	<time.h>
+	<string.h>
+	<locale.h>
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_layout_file>
+	<FileVersion major="1" minor="0" />
+	<ActiveTarget name="Debug" />
+	<File name="Ninja_funçoes.c" open="1" top="1" tabpos="1" split="0" active="1" splitpos="0" zoom_1="0" zoom_2="0">
+		<Cursor>
+			<Cursor1 position="25201" topLine="344" />
+		</Cursor>
+		<Folding>
+			<Collapse line="21" />
+			<Collapse line="28" />
+			<Collapse line="46" />
+			<Collapse line="86" />
+			<Collapse line="90" />
+			<Collapse line="99" />
+			<Collapse line="136" />
+			<Collapse line="141" />
+			<Collapse line="146" />
+			<Collapse line="154" />
+			<Collapse line="163" />
+			<Collapse line="182" />
+			<Collapse line="189" />
+			<Collapse line="223" />
+			<Collapse line="257" />
+			<Collapse line="276" />
+			<Collapse line="319" />
+			<Collapse line="339" />
+			<Collapse line="362" />
+			<Collapse line="541" />
+			<Collapse line="550" />
+			<Collapse line="558" />
+			<Collapse line="566" />
+		</Folding>
+	</File>
+</CodeBlocks_layout_file>

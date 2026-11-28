@@ -1,0 +1,1 @@
+Ninja nivel: 3 --- Abates: 7 --- Vida ao concluir: 200 --- XP final: 0
